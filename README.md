@@ -63,7 +63,7 @@ What I have not measured yet is the effect on delivery speed and on the number o
 
 | Area | Skills |
 |:---|:---|
-| Infrastructure | Terraform, Ansible, Linux |
+| Infrastructure | Linux |
 | Verification | TLA+ |
 | Languages | Shell, TypeScript |
 | Automation | n8n |
@@ -72,6 +72,7 @@ What I have not measured yet is the effect on delivery speed and on the number o
 
 | Area | Skills |
 |:---|:---|
+| Infrastructure | Terraform, Ansible |
 | Frontend | Vue, Tailwind CSS |
 | Languages | Python, JavaScript |
 | CMS | WordPress |
@@ -90,7 +91,7 @@ I lead the development team across backend engineering, integrations, DevOps, au
 
 - Laravel, PHP, MySQL
 - PHPStan / Larastan, PHPUnit, TLA+
-- GitHub Actions, Docker, Terraform, Ansible
+- GitHub Actions, Docker
 - Claude Code, MCP
 
 ### Team size
